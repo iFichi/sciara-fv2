@@ -1,0 +1,31 @@
+# Build artifacts
+*.o
+*.obj
+*.a
+*.so
+build/
+sciara-fv2_naive
+sciara-fv2_omp
+sciara-fv2_serial
+sciara-fv2_tiled_cfame
+sciara-fv2_tiled_cfamo
+sciara-fv2_tiled_basic_halo
+sciara-fv2_tiled_basic_no_halo
+
+# Simulation outputs
+*output*
+*.aux.xml
+
+# Profiling results (ncu / nsys)
+*.ncu-rep
+*.nsys-rep
+*.qdrep
+*.sqlite
+profile_*.csv
+
+# Editor / OS
+*.swp
+*~
+.vscode/
+.idea/
+.DS_Store
